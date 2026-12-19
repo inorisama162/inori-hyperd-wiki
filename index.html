@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f6f6fc">
+<title>이노리 하이퍼드 공략 위키</title>
+<meta property="og:locale" content="ko_KR">
+<meta property="og:type" content="website">
+<meta property="og:title" content="이노리 하이퍼드 공략 위키">
+<meta property="og:description" content="DAY 2 · 강철 페어리 관장 도전 시작 | 포획 도감과 체육관 공략">
+<meta property="og:url" content="https://inorisama162.github.io/inori-hyperd-wiki/">
+<meta property="og:image" content="https://inorisama162.github.io/inori-hyperd-wiki/inori-team.png">
+<meta property="og:image:alt" content="이노리와 마기아나, 두드리짱, 클레피">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="이노리의 하이퍼드 일차별 공략. DAY 2 강철 페어리 관장 도전 시작. 포획 도감, 체육관과 마기아나 육성법.">
+<style>
+/*Copyright (c) 2021, Kil Hyung-jin (https://github.com/orioncactus/pretendard),
+with Reserved Font Name Pretendard.
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.*/
+@font-face{font-family:Inori;src:url("PretendardVariable.woff2") format("woff2");font-weight:45 920;font-display:swap}
+:root{--ink:#1d233e;--muted:#626d87;--accent:#6445d6;--line:#e3e5f0;--soft:#f1eeff;--grey:#f6f7fc;--white:#fff;color-scheme:light}
+*{box-sizing:border-box}html{scroll-padding-top:84px}body,button,input,select{font-family:Inori,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;font-size:1rem;letter-spacing:-.024em;color:var(--ink)}
+body{margin:0;line-height:1.58;word-break:keep-all;overflow-wrap:anywhere;background:#f6f7fc;min-height:100vh}
+button,input,select{font:inherit}button{margin:0;padding:0;background:none;border:0}button,summary,a,input[type=checkbox],select{cursor:pointer;-webkit-tap-highlight-color:transparent}button:disabled{cursor:default}
+[hidden]{display:none!important}a{color:var(--accent);text-decoration:none}a:focus-visible,button:focus-visible,summary:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #9578ff;outline-offset:3px}h1,h2,h3,p,dl,dd,ul{margin:0}h1,h2,h3{font-weight:800;letter-spacing:-.045em;line-height:1.3}h2{font-size:1.38rem}h3{font-size:1.1rem}b,strong{font-weight:730}small{font-size:.875rem}
+.wrap{max-width:1200px;margin-inline:auto;width:calc(100% - 80px)}
+.icon{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;flex:none;vertical-align:middle}
+header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+.top,.logo,.headerlinks,.tools,.sectiontitle,.tags,.tags>span,.over,footer,footer>div,.crumb,.crumb a,.daytitle,nav,nav a,.line,.nameline,.source,.micro,.tracker h2,.defense h2,.defense>div,.compare,.links,.evo,.evo span,.close{display:flex;align-items:center}
+.top{height:72px;justify-content:space-between}.logo{gap:10px;color:var(--ink);font-size:1.34rem;letter-spacing:-.052em;font-weight:860}.logo>svg{width:35px;height:35px}.logo b{color:var(--accent);font-weight:850}.headerlinks{gap:10px}
+.tools{justify-content:center;gap:7px;min-height:39px;color:#434d66;padding:6px 13px;border:1px solid #dee1eb;box-shadow:0 1px 3px #29326605;background:white;border-radius:10px;font-size:.925rem;font-weight:640}.tools:hover{border-color:#9783eb;color:var(--accent)}.tools svg{width:17px;height:17px}
+.hero{margin-top:30px;position:relative;isolation:isolate;overflow:hidden;aspect-ratio:3.14;display:flex;align-items:center;border-radius:23px;background:#354b81;box-shadow:0 4px 16px #2233680d}
+.hero>img,.hero:after{position:absolute;inset:0;height:100%;width:100%;object-fit:cover;object-position:76% 50%;z-index:-2}.hero:after{content:"";z-index:-1;background:linear-gradient(90deg,#091942c9,#13265699 32%,#10214a08 67%,transparent)}
+.copy{padding:4.8%;color:white}.over{color:#fff;gap:9px;font-size:.85rem;letter-spacing:.115em;font-weight:700}.stars{width:23px;height:23px}.hero h1{margin-top:16px;font-size:clamp(2.3rem,5.1vw,4.43rem);line-height:1.1;letter-spacing:-.058em;font-weight:860;text-shadow:0 3px 14px #101b4740}.hero h1 span{color:#ffecaf}
+.sectiontitle{gap:11px;margin:34px 0 17px}.sectiontitle h2{font-size:1.55rem}.sectiontitle .icon{color:var(--accent);width:25px;height:25px;stroke-width:2.1}
+.days{display:grid;grid-template-columns:2.25fr repeat(3,1fr);gap:16px}
+.day{isolation:isolate;position:relative;min-width:0;min-height:218px;border-radius:19px;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.dnum{font-size:1.28rem;font-weight:820;letter-spacing:.015em;line-height:1.15}
+.open{border:2px solid #947af6;background:linear-gradient(113deg,#f3efff 15%,#ede6ff 54%,#eedafa);justify-content:flex-start;transition:box-shadow .16s,border-color .16s;padding:clamp(16px,2vw,30px);color:var(--ink)}
+.open:hover{border-color:#6542e4;box-shadow:0 5px 18px #6349d61f}
+.open:before{content:"";position:absolute;width:70%;aspect-ratio:1;right:-15%;border-radius:50%;background:radial-gradient(circle,#ffffff73 0 44%,transparent 44% 49%,#ffffff4c 49% 57%,transparent 57% 62%,#ffffff4c 62%);z-index:-2}
+.open>img{width:51%;max-height:97%;height:auto;position:absolute;object-fit:contain;right:1%;top:50%;transform:translateY(-50%);z-index:-1;filter:drop-shadow(0 8px 4px #3c266922)}
+.day-text{display:flex;flex-direction:column;align-items:flex-start;gap:15px}.open .dnum{background:var(--accent);color:white;font-size:.9rem;border-radius:7px;padding:6px 11px;letter-spacing:.05em}
+.open strong{font-size:clamp(1.22rem,2vw,1.68rem);font-weight:810;letter-spacing:-.055em;line-height:1.27}
+.tags{gap:7px;flex-wrap:wrap}.tags>span{border-radius:7px;gap:5px;font-weight:680;font-size:.875rem;line-height:1;padding:7px 10px}.tags .icon{width:16px;height:16px;stroke-width:2.2}.metal{color:#3e597c;background:#dce8f7}.pink{color:#a33279;background:#fce0f1}.open .metal{background:#d3e2f5}.open .pink{background:#ffd4ee}
+.spark{position:absolute;pointer-events:none}.spark.a{top:12%;right:5%}.spark.b{bottom:8%;right:37%}.spark.b svg{width:15px;height:15px}
+.locked{flex-direction:column;border:1px solid #dfe2ed;background:radial-gradient(ellipse,#f2f3f9 18%,transparent 87%),radial-gradient(circle at 4px 4px,#dfe3ef 1px,transparent 1.18px) 0 0/13px 13px,#f1f2f8;color:#737c95;gap:6px}.lock{width:41px;height:45px;margin-bottom:10px}.locked>span:last-child{font-size:.93rem;font-weight:580;color:#727a90}
+footer{justify-content:space-between;border-top:1px solid var(--line);margin-top:36px;padding:23px 0 35px;gap:17px;color:#707b94;font-size:.9rem;font-weight:520}footer>div{gap:22px}footer a,footer button{color:#55617d}footer a:hover,footer button:hover{color:var(--accent)}
+.crumb{gap:12px;margin:27px 0 12px;font-size:.9rem;font-weight:650;color:var(--accent)}.crumb a{gap:5px;color:var(--muted)}.crumb .icon{width:16px;height:16px}.crumb>span:first-of-type{color:#b2b9d0}
+.daytitle{gap:16px;flex-wrap:wrap}.daytitle h1{font-size:clamp(1.85rem,3.2vw,2.6rem);font-weight:840;letter-spacing:-.05em}.daytitle .tags>span{padding:8px 11px}
+nav{border-bottom:1px solid #dce0ed;gap:35px;margin:18px 0 24px;min-height:48px}nav a{gap:7px;position:relative;padding:13px 2px;font-size:1.05rem;font-weight:670;color:#59647e;white-space:nowrap}nav a[aria-current],nav a:hover{color:var(--accent)}nav a[aria-current]:after{content:"";position:absolute;bottom:-1px;height:3px;border-radius:2px;background:var(--accent);left:0;right:0}
+.bodygrid{display:grid;grid-template-columns:minmax(0,1fr) clamp(270px,26vw,322px);gap:24px;align-items:start}.content,article,aside{min-width:0}.panel,dialog,.gallery button{border:1px solid var(--line);background:white;border-radius:18px;box-shadow:0 2px 4px #21295404}
+.panel{padding:25px 27px}.panel+.panel{margin-top:17px}.line,.micro{justify-content:space-between;gap:8px}.line h2{font-size:1.4rem}.line h2 small{font-size:1rem;letter-spacing:-.015em;color:var(--accent);margin-left:3px}.line{margin-bottom:17px}.line>.hint{font-size:.9rem;color:var(--muted)}
+.gallery{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-bottom:16px}
+.gallery button{padding:12px 3px 14px;display:flex;align-items:center;flex-direction:column;gap:2px;border-radius:15px}.gallery button:hover{border-color:#ab99ee}.gallery button[aria-pressed=true]{box-shadow:inset 0 0 0 1px var(--accent);border-color:var(--accent);background:#f0edff}.gallery button[aria-pressed=true] strong{color:var(--accent)}.gallery button img{display:block;width:86%;height:clamp(80px,7.8vw,100px);object-fit:contain;margin-bottom:5px}.gallery button strong{font-size:1.065rem;line-height:1.35}.gallery small{color:var(--muted);font-weight:520;line-height:1.4}
+.nameline{gap:10px;flex-wrap:wrap}.no{font-size:.95rem;font-weight:660;font-variant-numeric:tabular-nums;color:#77839d}.dex .line h2{font-size:1.57rem}.nameline .tags{gap:5px}.nameline .tags>span{padding:6px 9px;font-size:.84rem}
+.source{gap:4px;font-size:.92rem;font-weight:650;white-space:nowrap}.source .icon{width:16px;height:16px}.rows a,.strip a,details a{font-weight:640}.rows a:hover,.source:hover,.links a:hover{text-decoration:underline}
+.rows{display:grid;grid-template-columns:110px minmax(0,1fr);border-top:2px solid #cdd2e1;font-size:1rem;line-height:1.56}
+.rows dt,.rows dd{padding:12px 15px;border-bottom:1px solid #e8eaf2}.rows dt{background:#f7f8fc;color:#4e5a73;font-weight:650}.rows dd{color:#343e58}.rows dd b{color:var(--ink)}
+.evo{gap:9px;flex-wrap:wrap}.evo span{gap:4px;font-weight:660}.evo img{width:34px;height:34px;object-fit:contain}.evo small{color:var(--accent);font-weight:650}
+.strip{margin-top:16px;padding:13px 16px;border-radius:10px;background:#f2f0ff;color:#493b88;line-height:1.55;display:flex;gap:13px}.strip strong{flex:none}.strip.warning{background:#fff3e9;color:#994b21}
+details{margin-top:17px;border-top:1px solid var(--line);padding-top:14px}summary{display:flex;justify-content:space-between;align-items:center;font-weight:680;list-style:none}summary::-webkit-details-marker{display:none}summary .icon{color:var(--muted);width:17px}details[open] summary .icon{transform:rotate(180deg)}details p,details ul{margin-top:12px;color:#4b5672}details ul{padding-left:20px}li+li{margin-top:6px}
+.bases{display:grid;grid-template-columns:repeat(6,1fr);gap:11px;padding:15px 0 6px}.bases small,.bases b{display:block}.bases small{color:var(--muted)}.bases b{font-size:1.15rem}.bases i{height:5px;border-radius:4px;display:block;background:linear-gradient(90deg,#8065df var(--percent),#eae8f7 var(--percent))}
+.micro{margin-top:15px}.mark{padding:6px 13px;background:var(--accent);color:white;font-size:.93rem;border-radius:9px;font-weight:650}.mark[aria-pressed=true]{background:#e4f5ee;color:#236350}.mark[aria-pressed=true]:before{content:"✓ ";font-weight:800}
+.caption{display:flex;gap:6px;font-size:.9rem;color:var(--muted);margin:14px 2px;align-items:flex-start}.caption .icon{width:17px;height:17px;margin-top:2px}
+aside .panel{padding:21px 22px}aside .panel h2{font-size:1.18rem;gap:9px}aside .panel h2 .icon{color:var(--accent);width:21px;height:21px;stroke-width:2}
+.tracker .line{margin-bottom:14px}.total{font-size:.98rem;color:var(--accent);font-weight:730}
+progress{height:7px;border-radius:6px;border:0;display:block;width:100%;background:#eeedf6;appearance:none;overflow:hidden;accent-color:var(--accent);margin-bottom:10px}progress::-webkit-progress-bar{background:#eeedf6}progress::-webkit-progress-value{background:var(--accent);border-radius:6px}progress::-moz-progress-bar{background:var(--accent)}
+#checklist label{display:flex;align-items:center;gap:10px;min-height:48px;cursor:pointer;font-size:1rem;font-weight:630}#checklist label+label{border-top:1px solid #eeeff6}#checklist small{margin-left:auto;color:var(--muted);font-weight:500}
+input[type=checkbox]{width:19px;height:19px;margin:0;appearance:none;display:grid;place-content:center;border-radius:6px;border:1.7px solid #b9bfd3;flex:none}
+input:checked{border-color:var(--accent);background:var(--accent)}input:checked:before{content:"";width:8px;height:4px;border-bottom:2px solid white;border-left:2px solid white;transform:rotate(-45deg);margin-top:-2px}input:checked+span{color:#766b9a;text-decoration:line-through}
+.savehint{font-size:.84rem;margin-top:5px;color:#747e94}.defense h2{margin-bottom:16px}.defense>div{gap:13px;font-size:1rem}.defense>div+div{margin-top:12px}.defense>div b{display:inline-block;min-width:52px;font-size:.9rem;text-align:center;padding:3px 6px;border-radius:6px}.weak{color:#b23135;background:#ffebed}.immune{background:#eae8ff;color:#5541a4}.resist{background:#e0f5ed;color:#136b55}.defense summary{font-size:.93rem;color:#525d78}
+.squad>div{display:grid;grid-template-columns:62px 110px 1fr;gap:15px;align-items:center;border-top:1px solid var(--line);padding:11px 0}.squad img{width:62px;height:62px;object-fit:contain}.squad small{display:block;color:var(--muted)}.squad p{color:#394560}
+.buildtop{display:grid;grid-template-columns:36% 1fr;gap:15px;align-items:center}.buildtop img{width:100%;border-radius:12px}.buildtop .rows{grid-template-columns:88px auto}.buildtop .rows dt,.buildtop .rows dd{padding:9px 10px}
+kbd,code{font-family:inherit;padding:2px 5px;border:1px solid #dedfec;border-radius:5px;background:white;font-weight:650;font-size:.94rem}
+.subtitle{margin:25px 0 12px}table{border-collapse:collapse;width:100%;text-align:left}th,td{border-bottom:1px solid var(--line);padding:10px 12px}th{background:var(--grey);color:#4d5772}td:first-child,td:nth-child(2){width:24%}.dim{color:var(--muted);font-size:.91rem;margin-top:14px}.compare{gap:10px;margin-bottom:18px}.compare>div{flex:1;padding:12px 6px;text-align:center;background:#f4f3ff;color:#49378f;border-radius:11px}.compare b{display:block;font-size:1.25rem}.compare i{font-style:normal;font-weight:520}
+dialog{width:min(calc(100% - 28px),560px);padding:25px;max-height:88vh;color:var(--ink);box-shadow:0 15px 35px #111c4928}dialog::backdrop{background:#0f153658}dialog h3{margin:19px 0 7px}.links{flex-wrap:wrap;gap:6px 15px}.close{justify-content:center;width:33px;height:33px;background:#eeeef7;border-radius:10px}#notice:not(:empty){position:fixed;z-index:20;left:50%;transform:translateX(-50%);bottom:24px;width:max-content;max-width:90%;background:#282348;color:white;padding:12px 20px;border-radius:12px;box-shadow:0 7px 15px #18234220}
+@media(max-width:1100px){
+.wrap{width:calc(100% - 52px)}.bodygrid{gap:16px}.days{gap:12px}.day{min-height:194px}.day-text{gap:13px}.open{padding:17px}.panel,aside .panel{padding:20px}.gallery{gap:7px}.gallery button{padding:9px 2px 11px}.rows{grid-template-columns:94px auto}.rows dd,.rows dt{padding:10px 11px}.buildtop{display:block}.buildtop img{width:min(100%,300px);display:block;margin:0 auto 14px}
+}
+@media(max-width:920px){
+.wrap{width:calc(100% - 38px)}.hero{min-height:250px;margin-top:20px}.top{height:64px}.sectiontitle{margin:24px 0 13px}.days{grid-template-columns:2.3fr repeat(3,1fr);gap:10px}.day{min-height:181px}.open{padding:14px}.open>img{width:47%;right:0}.open .tags>span{padding:6px 8px;gap:4px}.open strong{font-size:1.15rem}.day-text{gap:11px}.open .dnum{font-size:.84rem}.dnum{font-size:1.12rem}.lock{width:34px;height:37px}
+.bodygrid{grid-template-columns:1fr}aside{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}aside .panel+.panel{margin:0}.gallery button img{height:95px}.buildtop{display:grid}.buildtop img{margin:auto}.caption{margin-bottom:0}
+}
+@media(max-width:720px){
+.wrap{width:calc(100% - 30px)}.logo{font-size:1.15rem;gap:6px}.logo>svg{width:30px;height:30px}.headerlinks{gap:6px}.tools{padding:7px 9px;gap:5px;font-size:.88rem;min-height:36px}.hero{margin-top:15px;border-radius:18px;min-height:221px}.hero h1{font-size:clamp(1.85rem,6.4vw,2.6rem)}.over{font-size:.72rem;gap:7px}.stars{width:18px;height:18px}.sectiontitle h2{font-size:1.28rem}.sectiontitle .icon{width:21px;height:21px}.days{grid-template-columns:repeat(3,minmax(0,1fr))}.day{border-radius:15px;min-height:122px}.open{grid-column:1/-1;min-height:180px;padding:19px 23px}.open strong{font-size:1.42rem}.open>img{right:2%;width:47%;max-height:95%}.day-text{gap:10px}.locked{gap:3px}.lock{width:28px;height:31px;margin-bottom:6px}.dnum{font-size:1.03rem}.locked>span:last-child{font-size:.85rem}
+.crumb{margin:18px 0 10px}.daytitle{gap:8px}.daytitle .tags{display:none}.daytitle h1{font-size:clamp(1.48rem,5.8vw,1.9rem)}nav{justify-content:space-between;margin:10px 0 14px;gap:6px;min-height:45px}nav a{padding:12px 0;font-size:.99rem}nav .icon{display:none}
+.panel{padding:17px 15px;border-radius:15px}.line h2{font-size:1.24rem}.gallery button img{height:clamp(57px,14.2vw,84px);width:96%}.gallery{margin-bottom:12px;gap:5px}.gallery button{border-radius:11px;gap:0;padding:6px 1px 8px}.gallery button strong{font-size:clamp(.86rem,3.65vw,1rem)}.gallery button small{display:none}.dex .line h2{font-size:1.27rem}.nameline{gap:7px}.nameline .tags>span{font-size:.8rem;padding:5px 7px}.line{margin-bottom:13px}.no{font-size:.83rem}.rows,.buildtop .rows{grid-template-columns:79px minmax(0,1fr)}.rows dt,.rows dd{padding:10px 9px}.rows dt{font-size:.95rem}.evo{gap:6px}.evo img{display:none}.strip{flex-wrap:wrap;gap:4px 8px;padding:11px 13px}.squad>div{grid-template-columns:51px 1fr;gap:1px 12px}.squad img{grid-row:1 / span 2;width:51px;height:51px}.squad small{display:inline;margin-left:8px}.buildtop{display:block}.buildtop img{margin-bottom:13px}td,th{padding:9px 6px}td:first-child,td:nth-child(2){width:27%}.compare{gap:6px}.compare b{font-size:1.08rem}footer{flex-wrap:wrap;margin-top:24px;padding:20px 0 25px;justify-content:center;gap:10px}footer>span{display:none}footer>div{gap:20px}
+}
+@media(max-width:580px){
+#save span{display:none}#save{width:36px}#live .icon{display:none}.top{height:58px}.hero{min-height:208px}.hero>img{object-position:78% center}.hero:after{background:linear-gradient(90deg,#081a49c7,#0d1e5196 33%,transparent 69%),linear-gradient(0deg,#0c215d50,transparent 49%)}.copy{padding:5%}.hero h1{margin-top:11px;letter-spacing:-.05em}.over{font-size:.64rem;letter-spacing:.045em}.over svg{width:15px;height:15px}.open{padding:17px 18px}.open strong{font-size:1.32rem}.open .tags>span{font-size:.81rem}.open .tags svg{height:14px;width:14px}.spark.b{bottom:4%;right:39%}.open>img{right:1%}.sectiontitle{margin-top:21px}.day{min-height:112px}.open{min-height:175px}
+nav a{font-size:clamp(.84rem,3.72vw,.99rem);letter-spacing:-.045em}.days{gap:9px}.bodygrid{gap:15px}aside{grid-template-columns:1fr;gap:14px}.bases{grid-template-columns:repeat(3,1fr)}.nameline{gap:6px}.nameline .tags{gap:4px}.nameline .tags>span{font-size:.76rem;padding:5px 6px}.dex .source{font-size:.875rem}.rows,.buildtop .rows{grid-template-columns:76px minmax(0,1fr)}.rows dt,.rows dd,.buildtop .rows dt,.buildtop .rows dd{padding:10px 7px}.rows dd{padding-left:10px}.evo small{font-size:.81rem}.evo{gap:4px;font-size:.905rem}.nameline h2 small{font-size:.82rem}.dim{font-size:.875rem}.hero h1{font-size:clamp(1.53rem,7.05vw,2.35rem)}.buildtop img{width:100%;max-width:100%}
+}
+@media(max-width:385px){.wrap{width:calc(100% - 22px)}.gallery{gap:4px}.gallery button strong{font-size:.81rem}.open{padding:15px}.open strong{font-size:1.18rem}.open>img{width:46%}.no{display:none}.hero{min-height:184px}.logo{font-size:1.07rem}.panel{padding:15px 12px}.rows dt{font-size:.9rem}.compare b{font-size:1rem}.rows{grid-template-columns:69px minmax(0,1fr)}.tools{padding:6px}.daytitle h1{font-size:clamp(1.27rem,6vw,1.45rem)}nav{gap:4px}nav a{font-size:.81rem}.dnum{font-size:.96rem}}
+.hero{width:100%;max-width:100%}
+@media(max-width:920px){.hero{aspect-ratio:auto;height:max(250px,30vw)}}
+@media(max-width:720px){.hero{height:221px}}
+@media(max-width:580px){.hero{height:208px}.hero>img{object-position:77% center}.copy{padding:4.5%}.hero h1{font-size:clamp(1.53rem,6.85vw,2.35rem)}.over{font-size:.62rem}.evo small{font-size:.78rem}.evo{font-size:.865rem;gap:4px}.evo small,.evo span{white-space:nowrap}.rows dd{padding-right:4px}}
+@media(max-width:385px){.hero{height:184px}.evo{font-size:.84rem;gap:3px}.evo small{font-size:.71rem}}
+
+.hero{width:100%;height:auto;min-height:0;aspect-ratio:3/1;background:#181d61}
+.hero>img{object-position:50% top}
+.hero:after{background:linear-gradient(90deg,#09144473 0%,#10195733 28%,transparent 38%)}
+.copy{padding:3.6%}.hero h1{font-size:clamp(1.7rem,4.27vw,3.51rem);letter-spacing:-.052em;line-height:1.14;margin-top:14px}
+.over{font-size:clamp(.675rem,1.06vw,.875rem);letter-spacing:.09em}
+@media(max-width:920px){.hero h1{font-size:4.35vw;margin-top:9px}.over{letter-spacing:.05em;gap:6px}.over .stars{height:17px;width:17px}}
+@media(max-width:670px){.hero{aspect-ratio:auto;height:auto;display:block;padding-top:42%;background:#12194e}.hero>img{height:auto;width:131%;max-width:none;left:auto;right:-4%;object-fit:contain}.hero:after{background:linear-gradient(0deg,#141947 0%,#141947 20%,#19164f00 43%)}.copy{padding:0 12px 16px;text-align:center;position:relative}.hero h1{font-size:clamp(1.46rem,6.55vw,2.22rem);margin:0;line-height:1.26;letter-spacing:-.046em}.hero h1 br{display:none}.hero h1 span{margin-left:.2em}.over{display:none}}
+@media(min-width:465px) and (max-width:670px){.hero{padding-top:40%}.copy{padding-bottom:20px}}
+
+</style></head>
+<body>
+<svg width="0" height="0" style="position:absolute" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+<symbol id="i-list" viewBox="0 0 24 24"><rect x="5" y="4" width="15" height="18" rx="3"/><rect x="9" y="2" width="7" height="4" rx="1.5" fill="white"/><path d="m9 14 2.5 2.5L16.5 11"/></symbol>
+<symbol id="i-flash" viewBox="0 0 24 24"><path d="M14 2 4 14h7l-1 8 10-12h-7z"/></symbol>
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></symbol>
+<symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+<symbol id="i-steel" viewBox="0 0 24 24"><path d="m7 3 10 0 5.5 9L17 21H7L1.5 12Z"/><circle cx="12" cy="12" r="4"/></symbol>
+<symbol id="i-fairy" viewBox="0 0 24 24"><path d="m10 3 2.3 6.7L19 12l-6.7 2.3L10 21l-2.3-6.7L1 12l6.7-2.3Z"/><path d="M17 4h5m-2.5-2.5v5M18 19h4m-2-2v4"/></symbol>
+<symbol id="i-fight" viewBox="0 0 24 24"><path d="M5 12V7a2 2 0 0 1 4 0V5a2 2 0 0 1 4 0v1a2 2 0 0 1 4 0v2a2 2 0 0 1 4 0v6l-3 5v2H9v-2l-6-5q-2-3 2-4h6q2.5 0 1.5 3L9 14M9 7v3m4-4v4m4-2v3"/></symbol>
+<symbol id="i-ice" viewBox="0 0 24 24"><path d="M12 2v20M3.3 7l17.4 10M3.3 17 20.7 7M9 4l3 3 3-3M9 20l3-3 3 3M4 11l4-1-1-4m10 0-1 4 4 1M4 13l4 1-1 4m10 0-1-4 4-1"/></symbol>
+<symbol id="i-mind" viewBox="0 0 24 24"><path d="M11 13c-2-6 7-6 6 0-1 7-13 5-12-2 1-11 17-10 17 1 0 10-13 13-20 5"/></symbol>
+<symbol id="i-play" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="m10 8 6 4-6 4Z" fill="currentColor" stroke-width="1"/></symbol>
+<symbol id="i-coin" viewBox="0 0 24 24"><circle cx="9" cy="9" r="7"/><path d="M7 7h4v4H7zM9 18a7 7 0 1 0 9-9"/></symbol>
+<symbol id="i-bars" viewBox="0 0 24 24"><rect x="3" y="12" width="4" height="9" rx="1"/><rect x="10" y="7" width="4" height="14" rx="1"/><rect x="17" y="3" width="4" height="18" rx="1"/></symbol>
+<symbol id="i-battle" viewBox="0 0 24 24"><path d="m3 3 4 1 12 13-2 2L4 7ZM14 20l6-6m-2 4 4 4M14.5 8.5 19 4l3-1-1 4-4.5 4.5M9.5 14.5 6 18m-2-3 6 6m-4-3-4 4"/></symbol>
+<symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4"/><path d="M12 1v4m0 14v4M1 12h4m14 0h4"/></symbol>
+<symbol id="i-save" viewBox="0 0 24 24"><path d="M12 3v13m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+<symbol id="i-home" viewBox="0 0 24 24"><path d="M3 10l9-7 9 7v11h-7v-7h-4v7H3Z"/></symbol><symbol id="i-out" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4 10 14m0-9H4v15h15v-6"/></symbol><symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6 18 18M6 18 18 6"/></symbol><symbol id="i-info" viewBox="0 0 24 24"><path d="M12 11v5m0-9v.3M22 12A10 10 0 1 1 2 12a10 10 0 1 1 20 0"/></symbol><symbol id="i-globe" viewBox="0 0 24 24"><path d="M3 12h18m-9-10c6 6 6 14 0 20-6-6-6-14 0-20ZM22 12A10 10 0 1 1 2 12a10 10 0 1 1 20 0"/></symbol></defs></svg>
+
+<header><div class="wrap top">
+<a href="#home" class="logo" aria-label="이노리 하이퍼드 공략 위키 홈"><svg viewBox="0 0 32 32" shape-rendering="crispEdges" aria-hidden="true"><path fill="#252148" d="M10 2h12v2h4v3h3v5h2v9h-2v4h-3v3h-5v2H10v-2H6v-3H3v-4H1v-9h2V8h3V5h4Z"/><path fill="#8661ff" d="M11 5h10v2h4v3h2v4H5v-4h2V8h4Z"/><path fill="#5032b1" d="M21 7h4v4h2v3H15v-3h6Z"/><path fill="#fff" d="M5 17h22v4h-2v3h-4v3H11v-2H7v-4H5Z"/><path fill="#b8b1eb" d="M8 23h13v-2h4v-4h2v4h-2v3h-4v3H11v-2H8Z"/><path fill="#252148" d="M12 11h8v2h2v6h-2v2h-8v-2h-2v-6h2Z"/><path fill="#fff" d="M13 14h6v4h-6ZM8 9h4v2H8z"/><path fill="#ffbe44" d="M27 0h2v3h3v2h-3v3h-2V5h-3V3h3Z"/></svg><span>이노리 <b>하이퍼드</b></span></a>
+<div class="headerlinks"><a href="https://hyperdnetwork.vercel.app/" class="tools"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg>서버 위키</a><button type="button" class="tools" id="save" aria-label="HTML 저장"><svg class="icon" aria-hidden="true"><use href="#i-save"/></svg><span>HTML 저장</span></button><a class="tools" id="live" href="https://inorisama162.github.io/inori-hyperd-wiki/" hidden><svg class="icon" aria-hidden="true"><use href="#i-globe"/></svg>온라인판</a></div>
+</div></header>
+<main class="wrap">
+<section id="landing" aria-labelledby="title">
+<div class="hero">
+<img src="inori-team.png" width="2172" height="724" fetchpriority="high" alt="붉은 모자를 쓴 트레이너 이노리와 마기아나, 두드리짱, 클레피">
+<div class="copy"><div class="over"><svg class="stars" viewBox="0 0 24 24" fill="#ffdc65" shape-rendering="crispEdges" aria-hidden="true"><path d="M8 2h3v5h3v3h5v3h-5v3h-3v5H8v-5H5v-3H0v-3h5V7h3zM19 0h2v3h3v2h-3v3h-2V5h-3V3h3zM19 16h2v2h2v2h-2v2h-2v-2h-2v-2h2z"/></svg> INORI'S COBBLEMON WIKI</div>
+<h1 id="title">이노리 하이퍼드<br><span>공략 위키</span></h1></div>
+</div>
+<div class="sectiontitle"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg><h2>일차별 공략</h2></div>
+<div class="days">
+<a class="day open" href="#day2" aria-label="DAY 2 강철 페어리 관장 도전 시작">
+<div class="day-text"><span class="dnum">DAY 2</span><strong>강철 페어리<br>관장 도전 시작</strong><span class="tags"><span class="metal"><svg class="icon" aria-hidden="true"><use href="#i-steel"/></svg>강철</span><span class="pink"><svg class="icon" aria-hidden="true"><use href="#i-fairy"/></svg>페어리</span></span></div>
+<img width="475" height="475" src="portraits/959.png" alt="두드리짱">
+<span class="spark a"><svg class="stars" viewBox="0 0 24 24" fill="#ffdc65" shape-rendering="crispEdges" aria-hidden="true"><path d="M8 2h3v5h3v3h5v3h-5v3h-3v5H8v-5H5v-3H0v-3h5V7h3zM19 0h2v3h3v2h-3v3h-2V5h-3V3h3zM19 16h2v2h2v2h-2v2h-2v-2h-2v-2h2z"/></svg></span><span class="spark b"><svg class="stars" viewBox="0 0 24 24" fill="#ffdc65" shape-rendering="crispEdges" aria-hidden="true"><path d="M8 2h3v5h3v3h5v3h-5v3h-3v5H8v-5H5v-3H0v-3h5V7h3zM19 0h2v3h3v2h-3v3h-2V5h-3V3h3zM19 16h2v2h2v2h-2v2h-2v-2h-2v-2h2z"/></svg></span>
+</a>
+<button type="button" class="day locked" disabled aria-label="DAY 3 잠김"><svg class="lock" viewBox="0 0 30 32" shape-rendering="crispEdges" aria-hidden="true"><path fill="#999db5" d="M10 2h10v2h3v3h2v7h2v2h2v13h-2v2H3v-2H1V16h2v-2h2V7h2V4h3z"/><path fill="#f6f7fc" d="M11 8h8v2h1v4H10v-4h1z"/><path fill="#dfe1f0" d="M11 4h8v2h3v3h1v5h-2V8h-2V6h-8v2H9v6H7V8h2V6h2zM5 16h20v2h2v9h-2v2H5v-2H3v-9h2z"/><path fill="#c0c4d8" d="M5 26h17v-2h2v-7h2v1h1v9h-2v2H5Z"/><path fill="#fff" d="M6 17h7v2H6zm-2 2h2v3H4z"/><path fill="#898ea9" d="M13 18h4v1h1v4h-2v3h-2v-3h-2v-4h1z"/></svg><span class="dnum">DAY 3</span><span>잠김</span></button><button type="button" class="day locked" disabled aria-label="DAY 4 잠김"><svg class="lock" viewBox="0 0 30 32" shape-rendering="crispEdges" aria-hidden="true"><path fill="#999db5" d="M10 2h10v2h3v3h2v7h2v2h2v13h-2v2H3v-2H1V16h2v-2h2V7h2V4h3z"/><path fill="#f6f7fc" d="M11 8h8v2h1v4H10v-4h1z"/><path fill="#dfe1f0" d="M11 4h8v2h3v3h1v5h-2V8h-2V6h-8v2H9v6H7V8h2V6h2zM5 16h20v2h2v9h-2v2H5v-2H3v-9h2z"/><path fill="#c0c4d8" d="M5 26h17v-2h2v-7h2v1h1v9h-2v2H5Z"/><path fill="#fff" d="M6 17h7v2H6zm-2 2h2v3H4z"/><path fill="#898ea9" d="M13 18h4v1h1v4h-2v3h-2v-3h-2v-4h1z"/></svg><span class="dnum">DAY 4</span><span>잠김</span></button><button type="button" class="day locked" disabled aria-label="DAY 5 잠김"><svg class="lock" viewBox="0 0 30 32" shape-rendering="crispEdges" aria-hidden="true"><path fill="#999db5" d="M10 2h10v2h3v3h2v7h2v2h2v13h-2v2H3v-2H1V16h2v-2h2V7h2V4h3z"/><path fill="#f6f7fc" d="M11 8h8v2h1v4H10v-4h1z"/><path fill="#dfe1f0" d="M11 4h8v2h3v3h1v5h-2V8h-2V6h-8v2H9v6H7V8h2V6h2zM5 16h20v2h2v9h-2v2H5v-2H3v-9h2z"/><path fill="#c0c4d8" d="M5 26h17v-2h2v-7h2v1h1v9h-2v2H5Z"/><path fill="#fff" d="M6 17h7v2H6zm-2 2h2v3H4z"/><path fill="#898ea9" d="M13 18h4v1h1v4h-2v3h-2v-3h-2v-4h1z"/></svg><span class="dnum">DAY 5</span><span>잠김</span></button>
+</div></section>
+<section id="guide" aria-labelledby="daytitle" hidden>
+<div class="crumb"><a href="#home"><svg class="icon" aria-hidden="true"><use href="#i-home"/></svg>위키 홈</a><span>/</span><span>DAY 2</span></div>
+<div class="daytitle"><h1 id="daytitle">강철 페어리 관장 도전 시작</h1><span class="tags"><span class="metal"><svg class="icon" aria-hidden="true"><use href="#i-steel"/></svg>강철</span><span class="pink"><svg class="icon" aria-hidden="true"><use href="#i-fairy"/></svg>페어리</span></span></div>
+<nav aria-label="DAY 2 목차" id="toc"><a href="#day2"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg>포획 도감</a><a href="#day2/team"><svg class="icon" aria-hidden="true"><use href="#i-battle"/></svg>파티·체육관</a><a href="#day2/build"><svg class="icon" aria-hidden="true"><use href="#i-flash"/></svg>마기아나 육성</a><a href="#day2/types"><svg class="icon" aria-hidden="true"><use href="#i-target"/></svg>상성 계산</a></nav>
+<div class="bodygrid">
+<div class="content">
+<article data-tab="dex" aria-label="포획 도감">
+<div class="gallery" role="group" aria-label="포켓몬 선택">
+<button type="button" data-pick="tinkaton" aria-controls="tinkaton" aria-pressed="true"><img src="portraits/959.png" alt="" width="475" height="475"><strong>두드리짱</strong><small>유적</small></button><button type="button" data-pick="mawile" aria-controls="mawile" aria-pressed="false"><img src="portraits/303.png" alt="" width="475" height="475"><strong>입치트</strong><small>깊은 어둠</small></button><button type="button" data-pick="klefki" aria-controls="klefki" aria-pressed="false"><img src="portraits/707.png" alt="" width="475" height="475"><strong>클레피</strong><small>삼림 대저택</small></button><button type="button" data-pick="zacian" aria-controls="zacian" aria-pressed="false"><img src="portraits/10188.png" alt="" width="475" height="475"><strong>자시안</strong><small>전설 소식</small></button><button type="button" data-pick="magearna" aria-controls="magearna" aria-pressed="false"><img src="portraits/801.png" alt="" width="475" height="475"><strong>마기아나</strong><small>1일차 보유</small></button>
+</div>
+<div class="panel dex">
+<section id="tinkaton">
+<div class="line"><div class="nameline"><span class="no">#0959</span><h2>두드리짱</h2><span class="tags"><span class="pink">페어리</span><span class="metal">강철</span></span></div>
+<a class="source" href="https://cobblemon.kai-world.net/ko/pokemon/tinkaton">도감 <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a></div>
+<dl class="rows"><dt>추천 특성</dt><dd><b>틀깨기</b> · 물리 공격</dd><dt>출현</dt><dd><b>오버월드 유적 · Lv.38~51</b>　시간 제한 없음</dd><dt>조건</dt><dd>하늘 밝기 8~15 · 자연 지면. 일반 모래 지형의 <a href="https://wiki.cobblemon.com/index.php/Ruins">폐탑·폐가</a> 주변부터 탐색.</dd><dt>진화</dt><dd><div class="evo"><span><img src="portraits/957.png" alt="">어리짱</span><small>Lv.24 →</small><span><img src="portraits/958.png" alt="">벼리짱</span><small>Lv.38 →</small><span>두드리짱</span></div></dd><dt>대체 포획</dt><dd>같은 유적의 어리짱 Lv.5~30 또는 벼리짱 Lv.24~38.</dd><dt>추천 기술</dt><dd><b>거대해머</b> · 치근거리기 Lv.35 · 탁쳐서떨구기 Lv.52</dd></dl>
+<div class="strip">거대해머는 위력 160. 연속 사용이 안 되므로 치근거리기와 번갈아 사용.</div>
+<details><summary>종족값 합계 506 <svg class="icon" aria-hidden="true"><use href="#i-down"/></svg></summary><div class="bases"><div><small>HP</small><b>85</b><i style="--percent:47.22%"></i></div><div><small>공격</small><b>75</b><i style="--percent:41.67%"></i></div><div><small>방어</small><b>77</b><i style="--percent:42.78%"></i></div><div><small>특공</small><b>70</b><i style="--percent:38.89%"></i></div><div><small>특방</small><b>105</b><i style="--percent:58.33%"></i></div><div><small>스피드</small><b>94</b><i style="--percent:52.22%"></i></div></div></details>
+<div class="micro"><a class="source" href="https://cobblemon.org/pokemon/tinkaton">기술표 <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a><button class="mark" data-mark="0"></button></div>
+</section><section id="mawile" hidden>
+<div class="line"><div class="nameline"><span class="no">#0303</span><h2>입치트</h2><span class="tags"><span class="metal">강철</span><span class="pink">페어리</span></span></div>
+<a class="source" href="https://cobblemon.kai-world.net/ko/pokemon/mawile">도감 <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a></div>
+<dl class="rows"><dt>추천 특성</dt><dd><b>위협</b> · 물리 선발</dd><dt>출현</dt><dd><b>깊은 어둠 · Lv.13~38</b>　시간 제한 없음</dd><dt>조건</dt><dd>하늘 밝기 0~7 · 자연 지면. 일반 동굴에서도 희귀 출현.</dd><dt>진화</dt><dd>일반 진화 없음 · 메가입치트 특성은 천하장사.</dd><dt>추천 기술</dt><dd><b>기습 Lv.20 · 깨물어부수기 Lv.28</b><br>아이언헤드 Lv.36 · 치근거리기 Lv.48</dd><dt>1관 준비</dt><dd>Lv.30 이하 위협 개체 확보. 에스퍼 상대는 깨물어부수기.</dd></dl>
+<div class="strip">위협으로 물리 공격을 낮춘 뒤 교체. 기습은 상대가 공격하지 않으면 실패.</div>
+<details><summary>종족값 합계 380 <svg class="icon" aria-hidden="true"><use href="#i-down"/></svg></summary><div class="bases"><div><small>HP</small><b>50</b><i style="--percent:27.78%"></i></div><div><small>공격</small><b>85</b><i style="--percent:47.22%"></i></div><div><small>방어</small><b>85</b><i style="--percent:47.22%"></i></div><div><small>특공</small><b>55</b><i style="--percent:30.56%"></i></div><div><small>특방</small><b>55</b><i style="--percent:30.56%"></i></div><div><small>스피드</small><b>50</b><i style="--percent:27.78%"></i></div></div></details>
+<div class="micro"><a class="source" href="https://cobblemon.org/pokemon/mawile">기술표 <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a><button class="mark" data-mark="1"></button></div>
+</section><section id="klefki" hidden>
+<div class="line"><div class="nameline"><span class="no">#0707</span><h2>클레피</h2><span class="tags"><span class="metal">강철</span><span class="pink">페어리</span></span></div>
+<a class="source" href="https://cobblemon.kai-world.net/ko/pokemon/klefki">도감 <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a></div>
+<dl class="rows"><dt>추천 특성</dt><dd><b>짓궂은마음</b> · 보조 선발</dd><dt>출현</dt><dd><b>삼림 대저택 실내 · Lv.22~47</b>　시간 제한 없음</dd><dt>조건</dt><dd>Y 62 이상 · 하늘이 가려진 곳. 참나무·자작나무 판자, 양탄자 바닥 등.</dd><dt>대체 포획</dt><dd>문명 지대 구조물의 자연 지면. 일반 진화 없음.</dd><dt>추천 기술</dt><dd><b>비바라기 · 빛의장막 · 리플렉터</b> (기술머신)<br>속임수 Lv.48 또는 러스터캐논 Lv.36</dd><dt>특성</dt><dd>짓궂은마음으로 변화기 우선도 +1.</dd></dl>
+<div class="strip">불꽃에는 비바라기, 지진에는 리플렉터. 전자부유로 땅 기술을 피할 수 있는 건 클레피 자신뿐.</div>
+<details><summary>종족값 합계 470 <svg class="icon" aria-hidden="true"><use href="#i-down"/></svg></summary><div class="bases"><div><small>HP</small><b>57</b><i style="--percent:31.67%"></i></div><div><small>공격</small><b>80</b><i style="--percent:44.44%"></i></div><div><small>방어</small><b>91</b><i style="--percent:50.56%"></i></div><div><small>특공</small><b>80</b><i style="--percent:44.44%"></i></div><div><small>특방</small><b>87</b><i style="--percent:48.33%"></i></div><div><small>스피드</small><b>75</b><i style="--percent:41.67%"></i></div></div></details>
+<div class="micro"><a class="source" href="https://cobblemon.org/pokemon/klefki">기술표 <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a><button class="mark" data-mark="2"></button></div>
+</section><section id="zacian" hidden>
+<div class="line"><div class="nameline"><span class="no">#0888</span><h2>자시안 <small>검왕</small></h2><span class="tags"><span class="pink">페어리</span><span class="metal">강철</span></span></div>
+<a class="source" href="https://cobblemon.kai-world.net/ko/pokemon/zacian">도감 <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a></div>
+<dl class="rows"><dt>추천 특성</dt><dd><b>불요의검</b> · 수집·친선</dd><dt>출현</dt><dd><b>기본 코블몬 야생 스폰 없음.</b> 하이퍼드 전설 공지·도감 확인.</dd><dt>탐색 순서</dt><dd>기반 서버에는 <a href="https://hypernetwork.kr/probability/basics/">전설 정기 스폰</a>과 <a href="https://hypernetwork.kr/probability/fusion/">초전설 합성</a>에 포함. 하이퍼드 적용 여부·위치는 미확인.</dd><dt>폼 체인지</dt><dd><div class="evo"><span><img src="portraits/888.png" alt="">역전의 용사</span><small>녹슨검 →</small><span>검왕</span></div>기본형은 페어리 단일. 검왕일 때 강철 추가.</dd><dt>추천 기술</dt><dd>아이언헤드 Lv.33 · 치근거리기 · 인파이트 Lv.77</dd><dt>전용기</dt><dd>본가 기준 검왕의 아이언헤드는 거수참으로 변경.</dd></dl>
+<div class="strip">초전설은 체육관 출전 금지. 검왕 폼 적용과 친선전 허용 여부를 먼저 확인.</div>
+<details><summary>종족값 합계 700 <svg class="icon" aria-hidden="true"><use href="#i-down"/></svg></summary><div class="bases"><div><small>HP</small><b>92</b><i style="--percent:51.11%"></i></div><div><small>공격</small><b>150</b><i style="--percent:83.33%"></i></div><div><small>방어</small><b>115</b><i style="--percent:63.89%"></i></div><div><small>특공</small><b>80</b><i style="--percent:44.44%"></i></div><div><small>특방</small><b>115</b><i style="--percent:63.89%"></i></div><div><small>스피드</small><b>148</b><i style="--percent:82.22%"></i></div></div></details>
+<div class="micro"><a class="source" href="https://cobblemon.org/pokemon/zacian">기술표 <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a><button class="mark" data-mark="3"></button></div>
+</section><section id="magearna" hidden>
+<div class="line"><div class="nameline"><span class="no">#0801</span><h2>마기아나</h2><span class="tags"><span class="metal">강철</span><span class="pink">페어리</span></span></div>
+<a class="source" href="https://cobblemon.kai-world.net/ko/pokemon/magearna">도감 <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a></div>
+<dl class="rows"><dt>추천 특성</dt><dd><b>소울하트</b> · 특수 마무리</dd><dt>보유 개체</dt><dd><b>내아내임 · Lv.70 · 얌전</b>　<a href="https://vod.sooplive.com/player/215406397?change_second=18012&amp;link=true">상태창 05:00:12</a></dd><dt>포획 기록</dt><dd>1일차 동굴에서 조우. <a href="https://vod.sooplive.com/player/215406397?change_second=17116&amp;link=true">포획전 04:45:16</a></dd><dt>현재 기술</dt><dd>파동탄 · 아이언헤드 · 트릭가드 · 기어체인지</dd><dt>우선 목표</dt><dd><b>Lv.72 러스터캐논</b> 습득 확인. 아이언헤드와 교체.</dd><dt>육성</dt><dd>조심 · 특공 252 / HP 252 / 방어 4　<a href="#day2/build">메가진화 준비</a></dd></dl>
+<div class="strip">소울하트는 필드에 있는 동안 다른 포켓몬이 쓰러질 때마다 특공 +1. 후반에 투입.</div>
+<details><summary>종족값 합계 600 <svg class="icon" aria-hidden="true"><use href="#i-down"/></svg></summary><div class="bases"><div><small>HP</small><b>80</b><i style="--percent:44.44%"></i></div><div><small>공격</small><b>95</b><i style="--percent:52.78%"></i></div><div><small>방어</small><b>115</b><i style="--percent:63.89%"></i></div><div><small>특공</small><b>130</b><i style="--percent:72.22%"></i></div><div><small>특방</small><b>115</b><i style="--percent:63.89%"></i></div><div><small>스피드</small><b>65</b><i style="--percent:36.11%"></i></div></div></details>
+<div class="micro"><a class="source" href="https://cobblemon.org/pokemon/magearna">기술표 <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a><button class="mark" data-mark="4"></button></div>
+</section>
+</div>
+<p class="caption"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><span>코블몬 1.8.4 기본 출현 조건입니다. 하이퍼드 인게임 도감과 공지가 우선이에요.</span></p>
+</article>
+<article data-tab="team" hidden>
+<div class="panel">
+<div class="line"><h2>강철·페어리 파티</h2><span class="hint">친선전 기준</span></div>
+<div class="squad">
+<div><img src="portraits/707.png" alt="" width="475" height="475"><div><b>클레피</b><small>보조 선발</small></div><p>비바라기로 불꽃 약점을 완화. 물리전은 리플렉터, 특수전은 빛의장막.</p></div><div><img src="portraits/303.png" alt="" width="475" height="475"><div><b>입치트</b><small>물리 선발</small></div><p>위협으로 공격을 낮추고, 체력이 적은 상대는 기습으로 마무리.</p></div><div><img src="portraits/959.png" alt="" width="475" height="475"><div><b>두드리짱</b><small>물리 공격</small></div><p>거대해머로 돌파. 다음 턴은 다른 기술이나 교체.</p></div><div><img src="portraits/801.png" alt="" width="475" height="475"><div><b>마기아나</b><small>특수 마무리</small></div><p>약해진 상대를 잡아 소울하트 발동. 기어체인지는 특공을 올리지 않음.</p></div><div><img src="portraits/10188.png" alt="" width="475" height="475"><div><b>자시안</b><small>수집·친선</small></div><p>녹슨검을 지닌 검왕으로 운용. 초전설 허용 친선전 한정.</p></div>
+</div>
+<div class="strip"><strong>6번째 자리</strong><span>타입 제한이 없는 친선전이라면 일반 갸라도스. 불꽃 반감 · 땅 무효 · 전기 4배.</span></div>
+</div>
+<div class="panel">
+<div class="line"><h2>첫 체육관 도전</h2><a class="source" href="https://hyperdnetwork.vercel.app/gym-rules">체육관 규칙 <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a></div>
+<dl class="rows">
+<dt>현장 확인</dt><dd><b>1관 노말 · Lv.30 기준</b>　<a href="https://www.youtube.com/watch?v=ApAuWQugtfg&amp;t=34245s">에스퍼관 도전 기록</a><br>등록 화면에서 상대 타입과 레벨 제한 확인.</dd>
+<dt>선발</dt><dd><b>입치트 Lv.28~30</b> · 위협 + 깨물어부수기<br>에스퍼 반감, 악 기술로 순수 에스퍼에 2배.</dd>
+<dt>교체</dt><dd>물리 공격은 입치트의 위협, 특수 공격은 클레피의 빛의장막. 불꽃 견제에는 비바라기.</dd>
+<dt>진화 제한</dt><dd>Lv.30에서는 벼리짱까지. 두드리짱은 Lv.38부터.<br>Lv.70 마기아나는 등록 가능 여부부터 확인.</dd>
+<dt>대체 선발</dt><dd>PC의 리아코를 Lv.18 엘리게이로 진화. 물기를 익혔다면 에스퍼전 대타로 활용.</dd>
+</dl>
+<div class="strip warning"><strong>출전 제한</strong><span>초전설 자시안 제외. 환상·준전설·울트라비스트·패러독스 합계 2마리까지. 마기아나는 1자리 사용.</span></div>
+<details><summary>엔트리 등록 전 확인 <svg class="icon" aria-hidden="true"><use href="#i-down"/></svg></summary>
+<ul><li>같은 포켓몬·지닌물건 중복 금지. 배틀 중 가방 사용 불가.</li><li>메가진화와 Z기술 중 하나만 사용. 다이맥스·테라스탈 금지.</li><li>금지 기술·특성 및 익스트림 퍼스트 클리어 훈수 제한은 <a href="https://hyperdnetwork.vercel.app/gym-rules">서버 규칙</a> 확인.</li></ul></details>
+</div></article>
+<article data-tab="build" hidden>
+<div class="panel">
+<div class="line"><h2>내아내임 <small>Lv.70</small></h2><a class="source" href="https://vod.sooplive.com/player/215406397?change_second=18012&amp;link=true"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg> 05:00:12</a></div>
+<div class="buildtop"><img src="88-1.webp" loading="lazy" alt="1일차 방종일기 속 흑백 마기아나"><dl class="rows">
+<dt>현재</dt><dd>얌전 · 소울하트 · 지닌물건 없음</dd>
+<dt>목표 성격</dt><dd><b>조심</b> · 특공 상승, 공격 하락</dd>
+<dt>개체값</dt><dd>특공 31 우선. HP·스피드 확인.</dd>
+<dt>노력치</dt><dd><b>특공 252 · HP 252 · 방어 4</b></dd>
+</dl></div>
+<div class="strip"><strong>포크빌더</strong><span><kbd>Shift</kbd> + <kbd>F</kbd> 휴대폰에서 실행. <a href="https://hyperdnetwork.vercel.app/items/pokebuilder">보정 비용 확인</a></span></div>
+<h3 class="subtitle">기술 교체표</h3>
+<table><thead><tr><th>1일차</th><th>추천 기술</th><th>습득·용도</th></tr></thead>
+<tbody><tr><td>아이언헤드</td><td><b>러스터캐논</b></td><td>Lv.72 · 강철 특수기</td></tr>
+<tr><td>트릭가드</td><td><b>매지컬샤인</b></td><td>기술머신 또는 습득 목록 확인</td></tr>
+<tr><td>파동탄</td><td>유지</td><td>강철·노말·악 견제</td></tr>
+<tr><td>기어체인지</td><td>배틀용 유지</td><td>스피드 +2 · 공격 +1</td></tr></tbody></table>
+<p class="dim">Lv.72 습득 여부를 인게임 도감에서 먼저 확인. 하트비늘은 기술 목록 확인 후 사용.</p>
+</div>
+<div class="panel">
+<div class="line"><h2>메가마기아나</h2><a class="source" href="https://cobblemon.org/pokemon/magearna/mega">폼 데이터 <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a></div>
+<div class="compare"><div><small>특수공격</small><b>130 <i>→</i> 170</b></div><div><small>스피드</small><b>65 <i>→</i> 95</b></div><div><small>방어 · 특방</small><b>115 · 115</b></div></div>
+<dl class="rows"><dt>준비</dt><dd>가방·<code>/창고</code>·하이퍼마켓에서 <b>마기아나이트</b> 검색. 하이퍼드 입수처·확률 미확인.</dd>
+<dt>시험</dt><dd>메가스톤 장착 후 키스톤·해금 확인. 일반전에서 메가진화 선택 후 공격.</dd>
+<dt>친선전</dt><dd>교체가 예상될 때 기어체인지. 약해진 상대를 쓰러뜨려 소울하트로 특공 +1.</dd>
+<dt>폭주 레이드</dt><dd>기어체인지 대신 냉동빔 등 공격기. 메가 파워 발동 조건은 <kbd>F1</kbd> 확인.</dd></dl>
+<details><summary>6성 메가헬가 재도전 <svg class="icon" aria-hidden="true"><use href="#i-down"/></svg></summary><ul><li>물 타입 선발. 마기아나는 불꽃 약점, 파동탄은 헬가에 2배.</li><li><a href="https://vod.sooplive.com/player/215406397?change_second=15859&amp;link=true">04:24:19 연옥</a> · 16초 내 단지 3개를 나눠 밟기. 불길을 밟지 않게 한 방향으로 이동.</li><li><a href="https://vod.sooplive.com/player/215406397?change_second=15880&amp;link=true">04:24:40 불대문자</a> · 시전 중 화력 집중.</li></ul></details>
+</div></article>
+<article data-tab="types" hidden>
+<div class="panel"><div class="line"><h2>마기아나 기술 상성</h2><span class="hint">특수기 6종</span></div><div id="match"></div></div>
+</article>
+</div>
+<aside>
+<div class="panel tracker"><div class="line"><h2><svg class="icon" aria-hidden="true"><use href="#i-list"/></svg>오늘의 목표</h2><span class="total" aria-live="polite" id="total"></span></div>
+<progress max="6" value="1" aria-label="목표 진행률"></progress>
+<div id="checklist">
+<label><input type="checkbox" value="4" checked><span>마기아나</span><small>1일차 보유</small></label><label><input type="checkbox" value="0" ><span>두드리짱</span><small>유적</small></label><label><input type="checkbox" value="1" ><span>입치트</span><small>깊은 어둠</small></label><label><input type="checkbox" value="2" ><span>클레피</span><small>삼림 대저택</small></label><label><input type="checkbox" value="3" ><span>자시안</span><small>수집 목표</small></label><label><input type="checkbox" value="5" ><span>체육관 도전</span><small>1관</small></label>
+</div>
+<div class="savehint" id="saved">이 브라우저에 자동 저장</div></div>
+<div class="panel defense">
+<h2><svg class="icon" aria-hidden="true"><use href="#i-steel"/></svg>강철·페어리 상성</h2>
+<div><b class="weak">2배</b><span>불꽃 · 땅</span></div>
+<div><b class="immune">무효</b><span>독 · 드래곤</span></div>
+<div><b class="resist">¼배</b><span>벌레</span></div>
+<details><summary>나머지 상성 <svg class="icon" aria-hidden="true"><use href="#i-down"/></svg></summary><p><b>½배</b>　노말 · 풀 · 얼음 · 비행 · 에스퍼 · 바위 · 악 · 페어리</p><p><b>1배</b>　물 · 전기 · 격투 · 고스트 · 강철</p></details>
+</div>
+</aside>
+</div></section></main>
+<footer class="wrap"><span>이노리 하이퍼드 공략 위키</span><div>
+<a href="https://vod.sooplive.com/player/215406397">1일차 다시보기</a>
+<a href="https://hyperdnetwork.vercel.app/rules">서버 규칙</a>
+<button id="credits">자료 출처</button></div></footer>
+<dialog aria-labelledby="sourcetitle" id="resources">
+<div class="line"><h2 id="sourcetitle">자료 출처</h2><button class="close" aria-label="닫기" id="close"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button></div>
+<h3>이노리 · SOOP</h3><div class="links"><a href="https://vod.sooplive.com/player/215406397?change_second=17116&amp;link=true">04:45:16 마기아나 조우</a><a href="https://vod.sooplive.com/player/215406397?change_second=18012&amp;link=true">05:00:12 능력치</a></div>
+<h3>하이퍼드 서버 위키</h3><div class="links"><a href="https://hyperdnetwork.vercel.app/gym-rules">체육관 규칙</a><a href="https://hyperdnetwork.vercel.app/items/pokebuilder">포크빌더</a><a href="https://hyperdnetwork.vercel.app/contents/mega-raid">폭주 레이드</a></div>
+<h3>코블몬 출현 정보 · 기술표</h3><div class="links"><a href="https://wiki.cobblemon.com/index.php/Ruins">유적</a><a href="https://cobblemon.kai-world.net/ko/pokemon/tinkatink">어리짱</a><a href="https://cobblemon.kai-world.net/ko/pokemon/tinkatuff">벼리짱</a><a href="https://cobblemon.kai-world.net/ko/pokemon/tinkaton">두드리짱</a><a href="https://cobblemon.kai-world.net/ko/pokemon/mawile">입치트</a><a href="https://cobblemon.kai-world.net/ko/pokemon/klefki">클레피</a><a href="https://cobblemon.kai-world.net/ko/pokemon/zacian">자시안</a><a href="https://cobblemon.org/pokemon/magearna">마기아나</a><a href="https://cobblemon.org/pokemon/magearna/mega">메가마기아나</a></div>
+<h3>기반 서버 · 폼 체인지</h3><div class="links"><a href="https://hypernetwork.kr/probability/basics/">전설 정기 스폰</a><a href="https://hypernetwork.kr/probability/fusion/">초전설 합성</a><a href="https://wikidock.com/ko/items/rusted-sword">녹슨검</a></div>
+<p class="dim">하이퍼드 설정은 인게임 안내를 우선합니다.</p>
+<p class="dim">포켓몬 일러스트 © Pokémon / Nintendo / Creatures / GAME FREAK · <a href="https://github.com/PokeAPI/sprites">PokeAPI</a><br>메인 배너 · 이노리 캐릭터 기반 AI 일러스트　서체 · <a href="https://github.com/orioncactus/pretendard">Pretendard</a></p>
+</dialog>
+<div id="notice" role="status"></div>
+<script>
+(()=>{
+const $=s=>document.querySelector(s), all=s=>Array.from(document.querySelectorAll(s));
+const liveTitle='이노리 하이퍼드 공략 위키';
+const nav=all('#toc a'),tabs=all('[data-tab]'),buttons=all('[data-pick]');
+function show(){
+ const hash=location.hash, tab=nav.findIndex(a=>a.hash===hash);
+ const active=tab>=0;
+ $('#landing').hidden=active;$('#guide').hidden=!active;
+ document.title=active?'DAY 2 강철 페어리 관장 도전 시작 · '+nav[tab].textContent+' | '+liveTitle:liveTitle;
+ nav.forEach((x,i)=>{if(i===tab)x.setAttribute('aria-current','page');else x.removeAttribute('aria-current')});
+ tabs.forEach((s,i)=>s.hidden=i!==tab);
+ window.scrollTo(0,0);
+}
+if('scrollRestoration' in history)history.scrollRestoration='manual';
+window.addEventListener('hashchange',show);
+show();
+all('a[href^="https:"]').forEach(a=>{a.target='_blank';a.rel='noopener noreferrer'});
+buttons.forEach(btn=>btn.onclick=()=>buttons.forEach(el=>{
+ const current=btn===el;
+ el.setAttribute('aria-pressed',String(current));document.getElementById(el.dataset.pick).hidden=!current;
+}));
+const chk=all('#checklist input').sort((a,b)=>+a.value- +b.value),marks=all('[data-mark]'),key='inori-hyperd-wiki-day2-r1';
+try{
+ const saved=JSON.parse(localStorage.getItem(key)||'null');
+ if(Array.isArray(saved)&&saved.length===chk.length)chk.forEach((el,i)=>el.checked=saved[i]===true);
+}catch{$('#saved').textContent='현재 창에서만 저장'}
+function update(remember){
+ const n=chk.filter(c=>c.checked).length;
+ $('#total').textContent=n+' / '+chk.length;
+ $('progress').value=n;
+ marks.forEach((m,i)=>{const yes=chk[i].checked;m.textContent=yes?'보유 중':'보유로 표시';m.setAttribute('aria-pressed',String(yes));m.setAttribute('aria-label',buttons[i].querySelector('strong').textContent+' 보유 여부')});
+ if(remember)try{localStorage.setItem(key,JSON.stringify(chk.map(c=>c.checked)))}catch{$('#saved').textContent='현재 창에서만 저장'}
+}
+chk.forEach(c=>c.onchange=()=>update(true));marks.forEach((m,i)=>m.onclick=()=>{chk[i].checked=!chk[i].checked;update(true);notify(buttons[i].querySelector('strong').textContent+(chk[i].checked?' · 보유 완료':' · 보유 해제'))});
+update(false);
+const dialog=$('#resources');
+$('#credits').onclick=()=>dialog.showModal();$('#close').onclick=()=>dialog.close();
+dialog.onclick=e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close()}};
+let timer;function notify(text){clearTimeout(timer);$('#notice').textContent=text;timer=setTimeout(()=>$('#notice').textContent='',2400)}
+const save=$('#save');
+if(location.protocol==='file:'||document.documentElement.hasAttribute('data-offline')){
+ save.hidden=true;$('#live').hidden=false;
+}else save.onclick=async()=>{
+ save.disabled=true;
+ try{
+ notify('이미지와 글꼴을 담고 있어요.');
+ const html=await fetch(location.href.split('#')[0]).then(x=>x.text());
+ let result=html.replace('<html lang="ko">','<html lang="ko" data-offline>');
+ const refs=[...new Set(all('img').map(im=>im.getAttribute('src'))),'PretendardVariable.woff2'];
+ const assets=await Promise.all(refs.map(async name=>{
+ const response=await fetch(name);if(!response.ok)throw Error();
+ const blob=await response.blob();return new Promise((ok,fail)=>{const reader=new FileReader();reader.onload=()=>ok(reader.result);reader.onerror=fail;reader.readAsDataURL(blob)});
+ }));
+ if(!result.includes('id="landing"'))throw Error();
+ const paths=Object.fromEntries(refs.map((x,i)=>[x,assets[i]]));
+ result=result.replace(/(src="|url\(")([^"]+)"/g,(m,a,b)=>paths[b]?a+paths[b]+'"':m);
+ const blob=URL.createObjectURL(new Blob([result],{type:'text/html;charset=UTF-8'}));
+ const link=document.createElement('a');link.download='Inori_Hyperd_Wiki.html';link.href=blob;document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(blob),20000);
+ notify('오프라인 HTML을 준비했어요.');
+ }catch{notify('연결을 확인한 뒤 다시 저장해 주세요.')}finally{save.disabled=false}
+};
+})();
+
+</script><script>
+(() => {
+  const root = document.getElementById('match');
+  if (!root) return;
+  const types = '노말 불꽃 물 전기 풀 얼음 격투 독 땅 비행 에스퍼 벌레 바위 고스트 드래곤 악 강철 페어리'.split(' ');
+  const presets = [
+    ['에스퍼','에스퍼','','섀도볼은 에스퍼에 2배. 파동탄은 반감.'],
+    ['메가다부니','노말','페어리','노말이 섀도볼을 무효화. 강철로 페어리 약점 공략.'],
+    ['한카리아스','드래곤','땅','냉동빔은 4배. 먼저 지진을 맞을 상황이면 교체.'],
+    ['메가헬가','악','불꽃','파동탄은 2배. 불꽃이 위험하므로 물 타입 선발.'],
+    ['갸라도스','물','비행','10만볼트는 4배. 메가진화하면 물·악으로 변경.'],
+    ['메가갸라도스','물','악','10만볼트와 매지컬샤인은 2배. 자속 보정은 매지컬샤인만 적용.']
+  ];
+  // 공격 기술, 타입, 위력, 2배, 반감, 무효, 표시 색
+  const moves = [
+    ['매지컬샤인','페어리',80,'격투 드래곤 악','불꽃 독 강철','','#b63582'],
+    ['러스터캐논','강철',80,'얼음 바위 페어리','불꽃 물 전기 강철','','#4e6c89'],
+    ['파동탄','격투',80,'노말 얼음 바위 악 강철','독 비행 에스퍼 벌레 페어리','고스트','#b84b39'],
+    ['냉동빔','얼음',90,'풀 땅 비행 드래곤','불꽃 물 얼음 강철','','#127680'],
+    ['10만볼트','전기',90,'물 비행','전기 풀 드래곤','땅','#936203'],
+    ['섀도볼','고스트',80,'에스퍼 고스트','악','노말','#7054a6']
+  ];
+  function calc(target) {
+    return moves.map(([name,type,power,strong,weak,immune,color])=>{
+      const mult = target.reduce((n,t)=>n*(immune===t ? 0 : strong.split(' ').includes(t) ? 2 : weak.split(' ').includes(t) ? .5 : 1),1);
+      const stab = type==='강철'||type==='페어리';
+      return {name,type,color,mult,stab,value:power*mult*(stab?1.5:1)};
+    }).sort((a,b)=>b.value-a.value);
+  }
+  const option = types.map(t=>'<option>'+t+'</option>').join('');
+  root.innerHTML = `
+    <style>
+      #match{color:var(--ink,#202438);font-size:1rem;word-break:keep-all;line-height:1.6;container-type:inline-size}
+      #match *{box-sizing:border-box}
+      #match .mt-picks{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:18px}
+      #match .mt-picks button{appearance:none;display:inline-flex;align-items:center;justify-content:center;font:inherit;font-size:.9rem;font-weight:650;letter-spacing:-.03em;padding:7px 13px;min-height:38px;width:auto;border:1px solid var(--line,#dde1eb);border-radius:2rem;background:#fff;color:inherit;cursor:pointer;box-shadow:none;margin:0}
+      #match .mt-picks button:hover{border-color:var(--accent,#6047d5)}
+      #match .mt-picks button[aria-pressed="true"]{background:var(--accent,#6047d5);color:#fff;border-color:var(--accent,#6047d5)}
+      #match :is(button,select):focus-visible{outline:3px solid #6956bd;outline-offset:3px}
+      #match .mt-choices{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:16px}
+      #match .mt-choices label{display:block;font-size:.9rem;font-weight:650;color:var(--muted,#5e667c)}
+      #match .mt-choices select{appearance:none;display:block;width:100%;height:46px;margin:4px 0 0;border:1px solid var(--line,#dde1eb);border-radius:10px;font:inherit;font-size:1rem;padding:0 34px 0 13px;color:var(--ink,#202438);background:#fff url("data:image/svg+xml,%3Csvg width='18' height='18' viewBox='0 0 20 20' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='m5 8 5 5 5-5' fill='none' stroke='%23575C76' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 11px center;cursor:pointer}
+      #match .mt-result{padding:16px 18px;background:#f4f3ff;border-radius:12px}
+      #match .mt-top{display:flex;align-items:center;gap:7px 13px;justify-content:space-between;flex-wrap:wrap}
+      #match .mt-top strong{font-size:1.13rem;color:#5037af;letter-spacing:-.03em}
+      #match .mt-warn{color:#9c3a22;background:#ffede3;border-radius:6px;padding:3px 9px;font-size:.875rem;font-weight:700}
+      #match .mt-copy{margin:6px 0 0;font-size:1rem;line-height:1.65;color:inherit}
+      #match .mt-rows{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 22px;margin:10px 0 13px;padding:0;list-style:none}
+      #match .mt-rows li{display:flex;align-items:center;gap:9px;padding:12px 0;border-bottom:1px solid var(--line,#dde1eb);font-size:1rem;letter-spacing:-.03em;margin:0}
+      #match .mt-rows li::before{display:none}
+      #match .mt-rows b{margin-left:auto;white-space:nowrap;font-variant-numeric:tabular-nums}
+      #match .mt-rows span{color:var(--type);background:color-mix(in srgb,var(--type) 8%,white);font-size:.875rem;border-radius:6px;font-weight:700;min-width:53px;padding:2px 6px;text-align:center}
+      #match .mt-note{color:var(--muted,#5e667c);font-size:.875rem;line-height:1.65;margin:0}
+      @container (max-width:740px){#match .mt-rows{grid-template-columns:repeat(2,minmax(0,1fr))}}
+      @container (max-width:500px){#match .mt-rows{grid-template-columns:1fr}#match .mt-rows li{padding:8px 0}#match .mt-picks button{padding:7px 10px}#match .mt-choices{gap:8px}#match .mt-result{padding:14px}}
+      @media(max-width:670px){#match .mt-rows{grid-template-columns:1fr}#match .mt-top{flex-direction:column;align-items:flex-start}}
+    </style>
+    <div class="mt-picks" role="group" aria-label="상대 포켓몬 선택">${presets.map(p=>'<button type="button">'+p[0]+'</button>').join('')}</div>
+    <div class="mt-choices">
+      <label>상대 타입 1<select>${option}</select></label>
+      <label>상대 타입 2<select><option value="">없음</option>${option}</select></label>
+    </div>
+    <div class="mt-result" aria-live="polite" aria-atomic="true"></div>
+    <ol class="mt-rows" aria-label="마기아나 특수기 6종의 상성 순위"></ol>
+    <p class="mt-note">순위는 위력 × 상성 × 자속(1.5배) 기준. 표에는 상성만 표시하며 특성·날씨·서버 효과는 제외.</p>`;
+  const [a,b]=root.querySelectorAll('select');
+  const picks=Array.from(root.querySelectorAll('button'));
+  function render(){
+    if(a.value===b.value)b.value='';
+    Array.from(b.options).forEach(o=>o.disabled=o.value===a.value);
+    const target=[a.value,b.value].filter(Boolean);
+    const selection=presets.find(([,one,two])=>[one,two].includes(a.value)&&[one,two].includes(b.value));
+    picks.forEach((button,i)=>button.setAttribute('aria-pressed',String(selection===presets[i])));
+    const ranking=calc(target);
+    const danger=target.filter(t=>t==='땅'||t==='불꽃');
+    const tie=ranking.filter(r=>r.value===ranking[0].value).map(r=>r.name).join(' · ');
+    const note=selection?selection[3]:danger.length?'상대가 '+danger.join('·')+' 기술을 쓰면 마기아나가 2배로 맞아요. 교체할 동료를 먼저 정해 두세요.':'상대의 타입과 별개로 불꽃 기술이나 지진을 배웠을 수 있으니 기술 구성을 확인하세요.';
+    root.querySelector('.mt-result').innerHTML=`<div class="mt-top"><strong>${selection?selection[0]:target.join('·')} 상대 추천 · ${tie}</strong>${danger.length?'<span class="mt-warn">'+danger.join('·')+' 피격 2배</span>':''}</div><p class="mt-copy">${note}</p>`;
+    root.querySelector('.mt-rows').innerHTML=ranking.map(r=>`<li><span style="--type:${r.color}">${r.type}</span>${r.name}<b${r.mult>1?' style="color:var(--accent,#6047d5)"':''}>${r.mult}배</b></li>`).join('');
+  }
+  function setPreset(i){a.value=presets[i][1];b.value=presets[i][2];render()}
+  picks.forEach((button,i)=>button.addEventListener('click',()=>setPreset(i)));
+  [a,b].forEach(s=>s.addEventListener('change',render));
+  setPreset(0);
+})();
+
+</script>
+</body></html>
